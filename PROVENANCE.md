@@ -15,3 +15,8 @@ but not independent reimplementation or independent reproduction.
 Downloaded source papers are not redistributed.  Their retrieval URLs and
 local audit hashes are recorded in `SOURCES.md`.
 
+The version identity is the immutable candidate tag `v0.1.0-candidate`, the
+public source repository
+`https://github.com/ipitchford/odd-order-one-third-popular-differences`, and
+Zenodo version DOI `10.5281/zenodo.22161245` (concept DOI
+`10.5281/zenodo.22161244`).

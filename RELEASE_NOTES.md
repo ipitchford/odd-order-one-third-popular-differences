@@ -1,5 +1,7 @@
 # Release notes — v0.1.0-candidate
 
+Version DOI: `10.5281/zenodo.22161245`.
+
 This anonymous, unrefereed candidate records:
 
 - an explicit counterexample in `Z/21Z` to the strict one-third question in

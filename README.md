@@ -41,5 +41,6 @@ result.  The mathematical statement and proof are in [paper.md](paper.md).
 
 The public source repository is
 [ipitchford/odd-order-one-third-popular-differences](https://github.com/ipitchford/odd-order-one-third-popular-differences).
-Use the immutable candidate tag and version DOI once they are listed in
-`STATUS.md`; the moving `main` branch is not the archival citation target.
+The archival citation target is candidate tag `v0.1.0-candidate` and version
+DOI [10.5281/zenodo.22161245](https://doi.org/10.5281/zenodo.22161245);
+the moving `main` branch is not the archival citation target.

@@ -2,6 +2,9 @@
 
 **Anonymous — unrefereed candidate, 29 August 2026**
 
+**Version DOI:** [10.5281/zenodo.22161245](https://doi.org/10.5281/zenodo.22161245)
+**Source:** [GitHub repository](https://github.com/ipitchford/odd-order-one-third-popular-differences)
+
 ## Abstract
 
 AIM Problem 1.18 asks whether a finite nonempty subset \(A\) of an abelian

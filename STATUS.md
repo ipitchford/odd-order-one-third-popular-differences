@@ -3,7 +3,8 @@
 - **State:** anonymous unrefereed candidate accepted for guarded publication
 - **Claim class:** counterexample and elementary infinite-family theorem
 - **Creator:** Anonymous
-- **Public release:** mutable repository preparation; immutable tag and DOI pending
+- **Version identity:** `v0.1.0-candidate`; DOI `10.5281/zenodo.22161245`
+- **Public source:** `https://github.com/ipitchford/odd-order-one-third-popular-differences`
 - **Peer review:** none
 - **External specialist review:** none
 - **Independent reproduction:** none
