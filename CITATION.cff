@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this candidate with its status and version."
+title: "A three-layer obstruction for uniformly popular differences"
+type: article
+authors:
+  - family-names: "Anonymous"
+version: "0.1.0-candidate"
+license: CC0-1.0
+keywords:
+  - additive combinatorics
+  - difference sets
+  - popular differences
+  - counterexample

@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{A Three-Layer Obstruction for Uniformly Popular Differences}
+\author{Anonymous}
+\date{Unrefereed candidate --- 29 August 2026}
+\hypersetup{
+  pdftitle={A Three-Layer Obstruction for Uniformly Popular Differences},
+  pdfauthor={Anonymous},
+  pdfsubject={Unrefereed additive-combinatorics candidate},
+  pdfkeywords={additive combinatorics, difference sets, popular differences, counterexample}
+}
+\begin{document}
+\maketitle
+\begin{abstract}
+AIM Problem 1.18 asks whether a finite nonempty subset $A$ of an abelian group
+must have $A-A$ equal to a subgroup or a union of three cosets whenever every
+represented difference has more than $|A|/3$ ordered representations. We give
+a negative answer in $\mathbb Z/21\mathbb Z$. More generally, a three-layer
+construction gives counterexamples in odd cyclic groups for every fixed
+threshold below $2/5$. We do not claim sufficiency or sharpness at $2/5$.
+A targeted prior-art search found no direct statement of this construction,
+but novelty remains unverified pending unaffiliated specialist review.
+\end{abstract}
+
+For finite nonempty $A\subseteq G$, write
+\[
+r_A(d)=|\{(a,a')\in A^2:a-a'=d\}|,\qquad D=A-A.
+\]
+The final question in AIM Problem 1.18 (V. Lev) asks whether
+$r_A(d)>|A|/3$ throughout $D$ forces $D$ to be a subgroup or a union of three
+cosets of a common subgroup. The later Croot--Lev Problem 7.14 records the
+neighbouring half-threshold question but omits this final one-third question.
+
+\begin{theorem}
+In $G=\mathbb Z/21\mathbb Z$, let
+$A=\{0,1,2,7,9,14,15,16\}$. Then $r_A(d)>|A|/3$ for every $d\in A-A$, while
+$A-A$ is neither a subgroup nor a union of at most three cosets of a common
+subgroup.
+\end{theorem}
+\begin{proof}
+Use $\mathbb Z/21\mathbb Z\cong C_3\times C_7$. Under this isomorphism,
+\[
+A=(C_3\times\{0\})\cup(\{0,1\}\times\{1\})\cup(C_3\times\{2\}).
+\]
+The quotient-layer differences are $0,\pm1,\pm2$. For each first coordinate,
+a difference in layer $\pm2$ has 3 representations, one in layer $\pm1$ has
+4, and a central-layer difference has 7 or 8. Thus the representation spectrum
+is $3^{[6]},4^{[6]},7^{[2]},8^{[1]}$, and the minimum is $3>8/3$.
+As a checksum, $6\cdot3+6\cdot4+2\cdot7+1\cdot8=64=|A|^2$.
+There are 15 elements in $D$. Since $15\nmid21$, $D$ is not a subgroup. If
+$D$ were a union of $t\leq3$ distinct cosets of $K\leq G$, then
+$15=t|K|$, impossible because $|K|\mid21$.
+\end{proof}
+
+\begin{proposition}
+Let $H$ be a finite abelian group of order $h$, let
+$\varnothing\ne Y\subsetneq H$ have size $m$, and let $q\geq7$. In
+$H\times C_q$, set
+\[
+A=(H\times\{0\})\cup(Y\times\{1\})\cup(H\times\{2\}).
+\]
+Then $A-A=H\times\{0,\pm1,\pm2\}$, $|A|=2h+m$, and
+\[
+\min_{d\in A-A}r_A(d)=\min(h,2m).
+\]
+Consequently the strict one-third condition holds precisely when
+$2h/5<m<h$.
+\end{proposition}
+\begin{proof}
+Nonemptiness of $Y$ gives full support in all five quotient layers. The
+$\pm2$ layers have multiplicity $h$, the $\pm1$ layers have multiplicity
+$2m$, and a central difference $(u,0)$ has multiplicity
+$2h+r_Y(u)\geq2h$, where
+$r_Y(u)=|\{(y,y')\in Y^2:y-y'=u\}|$. This proves the minimum formula.
+Comparing both $h$ and
+$2m$ with $(2h+m)/3$ gives exactly $2h/5<m<h$.
+\end{proof}
+
+\begin{corollary}
+For every real $\theta<2/5$, there are an odd cyclic group $G$ and
+$A\subseteq G$ such that $r_A(d)>\theta|A|$ for every $d\in A-A$, while
+$A-A$ is neither a subgroup nor a union of at most three cosets of a common
+subgroup.
+\end{corollary}
+\begin{proof}
+Choose an odd prime $p\ne7$ satisfying $p>\theta/(2-5\theta)$, put $H=C_p$,
+$q=7$, and take $|Y|=(p+1)/2$. Such primes exist because there are arbitrarily
+large primes. The group $C_p\times C_7$ is cyclic of odd order $7p$, and
+\[
+\frac{\min r_A}{|A|}=\frac{2p}{5p+1}\longrightarrow\frac25
+\]
+from below. Also $|A-A|=5p$. The subgroup orders in $C_{7p}$ are
+$1,7,p,7p$, so $5p$ is neither a subgroup order nor $t|K|$ for $t\leq3$.
+\end{proof}
+
+The construction gives a lower obstruction only. It does not settle the
+threshold $2/5$, classify extremizers, or establish minimality of the
+$C_{21}$ witness.
+
+\begin{thebibliography}{9}
+\bibitem{AIM} American Institute of Mathematics, \emph{Palo Alto Problems},
+Problem 1.18 (V. Lev), 2004. \url{https://aimath.org/WWN/additivecomb/additivecomb.pdf}
+\bibitem{CL} E. Croot and V. F. Lev, Open problems in additive combinatorics,
+in \emph{Additive Combinatorics}, CRM Proc. Lecture Notes 43 (2007), 207--233.
+\bibitem{HLY} J. Hou, W. Li, and K. Yang, Popular Differences and the
+Croot--Lev Half-Threshold Problem, arXiv:2606.29297v1 (2026).
+\end{thebibliography}
+\end{document}

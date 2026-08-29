@@ -1,0 +1,19 @@
+{
+  "title": "A three-layer obstruction for uniformly popular differences",
+  "description": "Anonymous unrefereed candidate: a counterexample to the strict one-third question in AIM Problem 1.18 and a below-2/5 obstruction in odd cyclic groups.",
+  "creators": [{"name": "Anonymous"}],
+  "version": "0.1.0-candidate",
+  "publication_date": "2026-08-29",
+  "access_right": "open",
+  "license": "cc-zero",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": ["additive combinatorics", "difference sets", "popular differences", "counterexample"],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ipitchford/odd-order-one-third-popular-differences",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

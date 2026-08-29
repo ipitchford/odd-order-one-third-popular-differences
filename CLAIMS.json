@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "status": "anonymous-unrefereed-candidate",
+  "claims": [
+    {
+      "id": "C1",
+      "type": "finite-counterexample",
+      "statement": "In Z/21Z, A={0,1,2,7,9,14,15,16} satisfies r_A(d)>|A|/3 for every d in A-A, while A-A is neither a subgroup nor a union of at most three cosets of a common subgroup.",
+      "evidence": ["paper.md", "REPLAY_RECEIPT.json", "verify_counterexample.py", "verify_counterexample.mjs"],
+      "assurance": "internally-proved-and-replayed"
+    },
+    {
+      "id": "C2",
+      "type": "elementary-family-theorem",
+      "statement": "For finite abelian H of order h, nonempty proper Y subset H of size m, and q at least 7, the three-layer set A=(H x {0}) union (Y x {1}) union (H x {2}) has A-A=H x {0, plus-or-minus 1, plus-or-minus 2} and minimum difference multiplicity min(h,2m).",
+      "evidence": ["paper.md", "verify_counterexample.py"],
+      "assurance": "internally-proved-with-bounded-regression"
+    },
+    {
+      "id": "C3",
+      "type": "asymptotic-obstruction",
+      "statement": "For every real theta<2/5 there is an odd cyclic group G and A subset G for which r_A(d)>theta|A| for all d in A-A, while A-A is neither a subgroup nor a union of at most three cosets of a common subgroup.",
+      "evidence": ["paper.md"],
+      "assurance": "internally-proved"
+    }
+  ],
+  "nonClaims": [
+    "The threshold 2/5 is sufficient or sharp.",
+    "The C21 witness is minimal.",
+    "The result has passed external or journal peer review.",
+    "The result is novel beyond the documented targeted search."
+  ]
+}
+

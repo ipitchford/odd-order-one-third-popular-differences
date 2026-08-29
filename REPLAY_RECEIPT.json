@@ -1,0 +1,36 @@
+{
+  "boundedGeneralFormulaCases": 264,
+  "differenceSetIsAtMostThreeCosets": false,
+  "differenceSetIsSubgroup": false,
+  "differenceSetSize": 15,
+  "group": "C_3 x C_7",
+  "groupOrder": 21,
+  "isCounterexample": true,
+  "middle": [
+    0,
+    1
+  ],
+  "minimumRepresentationCount": 3,
+  "representationSpectrum": [
+    {
+      "count": 3,
+      "numberOfDifferences": 6
+    },
+    {
+      "count": 4,
+      "numberOfDifferences": 6
+    },
+    {
+      "count": 7,
+      "numberOfDifferences": 2
+    },
+    {
+      "count": 8,
+      "numberOfDifferences": 1
+    }
+  ],
+  "setSize": 8,
+  "status": "PASS",
+  "strictPopularity": true,
+  "threshold": "1/3"
+}

@@ -1,0 +1,9 @@
+Required replay environment
+===========================
+Python: 3.11 or later, standard library only
+Node.js: 18 or later, no packages
+Operating system: platform independent in intended semantics
+Network: not required
+Randomness: none
+External solver: none
+

@@ -1,0 +1,37 @@
+name: Verify candidate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Verify complete manifest
+        run: sha256sum -c MANIFEST.sha256
+      - name: Compile Python checkers
+        run: python -m py_compile verify_counterexample.py test_mutations.py
+      - name: Replay Python receipt
+        run: python verify_counterexample.py --receipt REPLAY_RECEIPT.json
+      - name: Replay with optimized Python
+        run: python -O verify_counterexample.py
+      - name: Replay JavaScript implementation
+        run: node verify_counterexample.mjs
+      - name: Run semantic mutation controls
+        run: python test_mutations.py
